@@ -4,10 +4,7 @@ import { useState } from 'react'
 import './App.css'
 import axios from 'axios';
 
-const API_BASE = "https://ec-course-api.hexschool.io/v2";
-// 請自行替換 API_PATH
-const API_PATH = "react-lesson-api";
-
+const { API_BASE, API_PATH } = import.meta.env;
 
 function App() {
   const [userData, setUserData] = useState({
