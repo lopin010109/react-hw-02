@@ -4,11 +4,7 @@ import { useState } from 'react'
 import './App.css'
 import axios from 'axios';
 
-console.log(import.meta.env);
-
 const { VITE_API_BASE: API_BASE, VITE_API_PATH: API_PATH } = import.meta.env;
-console.log(API_BASE, API_PATH);
-
 
 function App() {
   const [userData, setUserData] = useState({
